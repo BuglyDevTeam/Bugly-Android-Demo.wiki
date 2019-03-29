@@ -1,8 +1,8 @@
 **在app端初始化的时候创建监听器**：
 
-**全量升级状态回调**：Beta.upgradeStateListener = new UpgradeStateListener() 
+**1. 全量升级状态回调**：Beta.upgradeStateListener = new UpgradeStateListener() 
 
-**补丁回调接口**：Beta.betaPatchListener = new BetaPatchListener()
+**2. 补丁回调接口**：Beta.betaPatchListener = new BetaPatchListener()
 可以监听补丁接收、下载、合成的回调等
 
 **注意几个有用的初始化参数**：

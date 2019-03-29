@@ -13,7 +13,7 @@
 # 3. Tinker ID必须保证唯一么
 是的，如果两个base包的tinkerid是一样的，并且都联网激活了，那么后续补丁上传到后台的时候会出现匹配错误
 
-#4. 如何保证Tinker ID的唯一性
+# 4. 如何保证Tinker ID的唯一性
 有两种方法：
 <1> 我们建议用户默认开启autoGenerateTinkerId=true，自动生成的tinkerid会保证唯一性meta-data属性，默认规则是版本号_时间戳
 <2> 用户自己设定规则，比如参考插件的方式使用时间戳

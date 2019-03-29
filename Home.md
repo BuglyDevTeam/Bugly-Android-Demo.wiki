@@ -1,4 +1,6 @@
 # 热更新问题汇总
+[热更新SDK接入说明](https://github.com/BuglyDevTeam/Bugly-Android-Demo/wiki/%E7%83%AD%E6%9B%B4%E6%96%B0SDK%E6%8E%A5%E5%85%A5%E8%AF%B4%E6%98%8E)
+
 [Tinker ID该怎么设置](https://github.com/BuglyDevTeam/Bugly-Android-Demo/wiki/Tinker-ID%E8%AF%A5%E6%80%8E%E4%B9%88%E8%AE%BE%E7%BD%AE)
 
 [上传补丁包，一直提示上传失败](https://github.com/BuglyDevTeam/Bugly-Android-Demo/wiki/%E4%B8%8A%E4%BC%A0%E8%A1%A5%E4%B8%81%E5%8C%85%E5%90%8E%EF%BC%8C%E4%B8%80%E7%9B%B4%E6%8F%90%E7%A4%BA%E4%B8%8A%E4%BC%A0%E5%A4%B1%E8%B4%A5)

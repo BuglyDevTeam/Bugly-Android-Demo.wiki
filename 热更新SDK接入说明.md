@@ -4,7 +4,8 @@
 
 1.阅读一遍官网文档，这里对bugly 热更新 sdk做了详细描述
 
-2.相信看完官网文档后有些同学会比较晕，没关系，运行https://github.com/BuglyDevTeam/Bugly-Android-Demo/tree/master/BuglyHotfixDemo/demo-test-apk/ 这里的demo apk，体验一遍热更新的效果，里面附录有使用说明
+2.相信看完官网文档后有些同学会比较晕，没关系，运行https://github.com/BuglyDevTeam/Bugly-Android-Demo/tree/master/BuglyHotfixDemo/demo-test-apk/
+ 这里的demo apk，体验一遍热更新的效果，里面附录有使用说明
 
 3.参考https://github.com/BuglyDevTeam/Bugly-Android-Demo/tree/master/BuglyHotfixDemo，第一次接入不建议改动太多，尽量完全按照demo配置做，等基础功能跑通之后再了解每一个参数细节
 
@@ -12,7 +13,7 @@
 
 <1>使用assembleRelease构建base apk，构建完了要安装这个apk并联网激活，否则补丁无法上传到后台，因为补丁合法的前提是有对应的base版本存在
 
-<2>修改tinker-support.gradle，修改def baseApkDir = "base apk所在目录"，这是为了第三步构建patch做准备
+<2>修改tinker-support.gradle，def baseApkDir = "base apk所在目录"，这是为了第三步构建patch做准备
 
 <3>随便修改一行代码，使用buildTinkerPatchRelease构建生成patch，好了到此为止你可以将patch上传到后台
 

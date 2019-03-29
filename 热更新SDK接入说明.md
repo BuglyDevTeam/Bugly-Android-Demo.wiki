@@ -9,9 +9,13 @@
 3.参考https://github.com/BuglyDevTeam/Bugly-Android-Demo/tree/master/BuglyHotfixDemo，第一次接入不建议改动太多，尽量完全按照demo配置做，等基础功能跑通之后再了解每一个参数细节
 
 4.有了demo作为配置基础，下面只要做几步：
+
 <1>使用assembleRelease构建base apk，构建完了要安装这个apk并联网激活，否则补丁无法上传到后台，因为补丁合法的前提是有对应的base版本存在
+
 <2>修改tinker-support.gradle，修改def baseApkDir = "base apk所在目录"，这是为了第三步构建patch做准备
+
 <3>随便修改一行代码，使用buildTinkerPatchRelease构建生成patch，好了到此为止你可以将patch上传到后台
+
 <4>打开base apk后很多同学疑惑为什么收不到更新包，如果你也是这样，不放参考demo加个按钮主动查询后台是否有更新包存在，同时查看logcat日志TAG为"crashreport"。bugly获取更新包策略需要客户端主动请求而非后台推送，因此用户可以根据app使用场景来决定什么时机在什么页面调用Beta.checkUpgrade()来请求更新策略。
 
 至此，如果上面步骤都做好了理论上base apk启动后可以接收到Patch，然后下载，合并，最后提示apk重启。重启后的apk即是合并了patch后的新的apk。

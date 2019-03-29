@@ -1,10 +1,12 @@
 # 热更新问题汇总
-[1. 上传补丁包，一直提示上传失败](https://github.com/BuglyDevTeam/Bugly-Android-Demo/wiki/%E4%B8%8A%E4%BC%A0%E8%A1%A5%E4%B8%81%E5%8C%85%E5%90%8E%EF%BC%8C%E4%B8%80%E7%9B%B4%E6%8F%90%E7%A4%BA%E4%B8%8A%E4%BC%A0%E5%A4%B1%E8%B4%A5)
+[Tinker ID该怎么设置](https://github.com/BuglyDevTeam/Bugly-Android-Demo/wiki/Tinker-ID%E8%AF%A5%E6%80%8E%E4%B9%88%E8%AE%BE%E7%BD%AE)
 
-[2. 上传补丁包失败，提示“未匹配到可安装补丁包的app版本”](https://github.com/BuglyDevTeam/Bugly-Android-Demo/wiki/%E4%B8%8A%E4%BC%A0%E8%A1%A5%E4%B8%81%E5%8C%85%E5%A4%B1%E8%B4%A5%EF%BC%8C%E6%8F%90%E7%A4%BA%E2%80%9C%E6%9C%AA%E5%8C%B9%E9%85%8D%E5%88%B0%E5%8F%AF%E5%AE%89%E8%A3%85%E8%A1%A5%E4%B8%81%E5%8C%85%E7%9A%84app%E7%89%88%E6%9C%AC%E2%80%9D)
+[上传补丁包，一直提示上传失败](https://github.com/BuglyDevTeam/Bugly-Android-Demo/wiki/%E4%B8%8A%E4%BC%A0%E8%A1%A5%E4%B8%81%E5%8C%85%E5%90%8E%EF%BC%8C%E4%B8%80%E7%9B%B4%E6%8F%90%E7%A4%BA%E4%B8%8A%E4%BC%A0%E5%A4%B1%E8%B4%A5)
 
-[3. 加固的app怎么热更新](https://github.com/BuglyDevTeam/Bugly-Android-Demo/wiki/%E5%8A%A0%E5%9B%BA%E7%9A%84app%E6%80%8E%E4%B9%88%E7%83%AD%E6%9B%B4%E6%96%B0)
+[上传补丁包失败，提示“未匹配到可安装补丁包的app版本”](https://github.com/BuglyDevTeam/Bugly-Android-Demo/wiki/%E4%B8%8A%E4%BC%A0%E8%A1%A5%E4%B8%81%E5%8C%85%E5%A4%B1%E8%B4%A5%EF%BC%8C%E6%8F%90%E7%A4%BA%E2%80%9C%E6%9C%AA%E5%8C%B9%E9%85%8D%E5%88%B0%E5%8F%AF%E5%AE%89%E8%A3%85%E8%A1%A5%E4%B8%81%E5%8C%85%E7%9A%84app%E7%89%88%E6%9C%AC%E2%80%9D)
 
-[4. 如何设置APP升级和热更新状态的回调](https://github.com/BuglyDevTeam/Bugly-Android-Demo/wiki/%E5%A6%82%E4%BD%95%E8%AE%BE%E7%BD%AEAPP%E5%8D%87%E7%BA%A7%E5%92%8C%E7%83%AD%E6%9B%B4%E6%96%B0%E7%8A%B6%E6%80%81%E7%9A%84%E5%9B%9E%E8%B0%83)
+[加固的app怎么热更新](https://github.com/BuglyDevTeam/Bugly-Android-Demo/wiki/%E5%8A%A0%E5%9B%BA%E7%9A%84app%E6%80%8E%E4%B9%88%E7%83%AD%E6%9B%B4%E6%96%B0)
+
+[如何设置APP升级和热更新状态的回调](https://github.com/BuglyDevTeam/Bugly-Android-Demo/wiki/%E5%A6%82%E4%BD%95%E8%AE%BE%E7%BD%AEAPP%E5%8D%87%E7%BA%A7%E5%92%8C%E7%83%AD%E6%9B%B4%E6%96%B0%E7%8A%B6%E6%80%81%E7%9A%84%E5%9B%9E%E8%B0%83)
 
 

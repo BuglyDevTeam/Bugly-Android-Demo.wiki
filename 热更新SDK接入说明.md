@@ -19,4 +19,6 @@
 
 <4>打开base apk后很多同学疑惑为什么收不到更新包，如果你也是这样，不放参考demo加个按钮主动查询后台是否有更新包存在，同时查看logcat日志TAG为"crashreport"。bugly获取更新包策略需要客户端主动请求而非后台推送，因此用户可以根据app使用场景来决定什么时机在什么页面调用Beta.checkUpgrade()来请求更新策略。
 
+5. 最后建议，tinker和bugly sdk建议参考官方demo使用的版本
+
 至此，如果上面步骤都做好了理论上base apk启动后可以接收到Patch，然后下载，合并，最后提示apk重启。重启后的apk即是合并了patch后的新的apk。

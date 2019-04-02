@@ -1,4 +1,5 @@
 # Bugly通用问题
+[Android Q 适配了么](https://github.com/BuglyDevTeam/Bugly-Android-Demo/wiki/Android-Q-%E9%80%82%E9%85%8D%E4%BA%86%E4%B9%88)
 
 [Bugly不支持Android 9.0么，提示Cleartext HTTP traffic to android.bugly.qq.com not permitted](https://github.com/BuglyDevTeam/Bugly-Android-Demo/wiki/Bugly%E4%B8%8D%E6%94%AF%E6%8C%81Android-9.0%E4%B9%88%EF%BC%8C%E6%8F%90%E7%A4%BAHTTPS%E9%94%99%E8%AF%AF)
 

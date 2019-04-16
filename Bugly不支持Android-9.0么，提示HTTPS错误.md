@@ -3,7 +3,7 @@
 > Cleartext HTTP traffic to android.bugly.qq.com not permitted
 
 解决方法：
-1.在资源文件新建xml目录，新建文件network_security_config.xml
+1.在res下新建xml目录，新建文件network_security_config.xml
 ```xml
 
 <?xml version="1.0" encoding="utf-8"?>

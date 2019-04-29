@@ -36,10 +36,44 @@
 
 3.经过步骤1和2可以确认一个crash发生后是否被bugly捕获，捕获后是否成功上传。如果发现没有捕获或者捕获了但是没上传该如何处理呢？经过大量用户反馈总结原因主要有：
 
-<1>bugly接入未成功。在接入bugly之前请参考官网文档和DEMO完整运行一遍
+<1>bugly接入未成功。在接入bugly之前请参考官网文档和DEMO完整运行一遍。
+
+[官网文档](https://bugly.qq.com/docs/user-guide/instruction-manual-android/?v=20180709165613)
+
+[DEMO](https://github.com/BuglyDevTeam/Bugly-Android-Demo/tree/master/BuglySDKDemo)
 
 <2>java crash发生后无法上报，但是native crash可以上报。具体案例分析参考
 
-<3>我的APP是多进程，该如何设置呢？发现有些进程的crash发生后没有及时上报。具体案例分析参考
+答：bugly sdk对java crash的捕获是通过实现UncaughtExceptionHandler接口，请检查app内部还有哪些地方实现了UncaughtExceptionHandler，实现的地方是否在处理完毕之后将消息抛给下一个消费者比如bugly，如果没有的话那么很可能bugly没有捕获到堆栈。修改建议是APP初始化的时候将Bugly初始化放到其他sdk或者实现UncaughtExceptionHandler接口的代码后面，避免bugly实现的逻辑被覆盖。
 
-<4>app crash后从本地日志看bugly已经捕获了，但是没有成功上传，也看不到上报的日志信息。具体案例参考
+<3>我的APP是多进程，发现有些进程的crash发生后没有及时上报。
+
+答：请检查bugly初始化是否设置了仅主进程为上报进程，如果用户希望所有进程发生的crash都可以实时上报，请将所有的进程都设置为上报进程。如果用户没有主动设置，初始化的时候默认为true。
+
+<4>app crash后从本地日志看bugly已经捕获了，但是没有成功上传，也看不到上报的日志信息。
+
+答：请检查Bugly初始化是否设置了
+
+```java
+UserStrategy strategy = new UserStrategy(appContext);
+strategy.setCrashHandleCallback(new CrashReport.CrashHandleCallback() {
+    public Map<String, String> onCrashHandleStart(int crashType, String errorType, 
+            String errorMessage, String errorStack) {
+        LinkedHashMap<String, String> map = new LinkedHashMap<String, String>();
+        map.put("Key", "Value");
+        return map;
+    }
+
+    @Override
+    public byte[] onCrashHandleStart2GetExtraDatas(int crashType, String errorType, 
+            String errorMessage, String errorStack) {
+        try {
+            return "Extra data.".getBytes("UTF-8");
+        } catch (Exception e) {
+            return null;
+        }
+    }
+
+});
+```
+请注意，crash发生后在上报之前会回调这里，用于设置用户自定义数据，请确保这两个方法不会耗时很久，如果发生阻塞会引起bugly上报失败。

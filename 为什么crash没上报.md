@@ -1,6 +1,6 @@
 经常有同学反馈，为什么接入了bugly但是crash却没有上报，bugly后台看不到crash呢？如果你现在遇到这个问题请参考以下步骤：
 
-1.确保打开了bugly debug开关，如果打开成功，可以看到bugly初始化、crash发生过程bugly捕获上报crash过程的logcat日志，对应的TAG为"crashreport"，比如logcat -s CrashReport可以过滤出bugly相关的日志。
+1.确保打开了bugly debug开关，如果打开了可以看到bugly初始化、crash发生过程的logcat日志。TAG为"crashreport"，比如logcat -s CrashReport可以过滤出bugly相关的日志。
 
 2.有了日志，从哪里可以看到crash是否上报了呢？请本地模拟一个crash，然后查看crash发生过程logcat日志。一个crash发生后正常的日志应该包括如下信息
 
@@ -34,8 +34,7 @@
 ```
 如果没有看到这些日志，说明本次发生的crash没有上报。
 
-3.经过步骤1和2可以确认一个crash发生后是否被bugly捕获，捕获后是否成功上传。如果发现没有捕获或者上传该如何处理呢？经过处理大量用户反馈
-原因主要有：
+3.经过步骤1和2可以确认一个crash发生后是否被bugly捕获，捕获后是否成功上传。如果发现没有捕获或者捕获了但是没上传该如何处理呢？经过大量用户反馈总结原因主要有：
 
 <1>bugly接入未成功。在接入bugly之前请参考官网文档和DEMO完整运行一遍
 

@@ -3,6 +3,9 @@
 
 [Bugly不支持Android 9.0么，提示Cleartext HTTP traffic to android.bugly.qq.com not permitted](https://github.com/BuglyDevTeam/Bugly-Android-Demo/wiki/Bugly%E4%B8%8D%E6%94%AF%E6%8C%81Android-9.0%E4%B9%88%EF%BC%8C%E6%8F%90%E7%A4%BAHTTPS%E9%94%99%E8%AF%AF)
 
+# CRASH问题汇总
+[为什么crash没上报](https://github.com/BuglyDevTeam/Bugly-Android-Demo/wiki/%E4%B8%BA%E4%BB%80%E4%B9%88crash%E6%B2%A1%E4%B8%8A%E6%8A%A5)
+
 # 热更新问题汇总
 [**置顶|热更新SDK接入说明**](https://github.com/BuglyDevTeam/Bugly-Android-Demo/wiki/%E7%83%AD%E6%9B%B4%E6%96%B0SDK%E6%8E%A5%E5%85%A5%E8%AF%B4%E6%98%8E)
 

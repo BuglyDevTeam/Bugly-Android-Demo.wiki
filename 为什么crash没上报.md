@@ -50,7 +50,13 @@
 
 答：请检查bugly初始化是否设置了仅主进程为上报进程，如果用户希望所有进程发生的crash都可以实时上报，请将所有的进程都设置为上报进程。如果用户没有主动设置，初始化的时候默认为true。
 
-<4>app crash后从本地日志看bugly已经捕获了，但是没有成功上传，也看不到上报的日志信息。
+<4>app crash后从本地日志看bugly已经捕获了，但是没有成功上传，也看不到上报的日志信息。每次日志走到这里便结束了
+```xml
+04-25 16:47:35.462: I/CrashReport(10414): [crash callback] start user's callback:onCrashHandleStart()
+04-25 16:47:35.462: D/CrashReport(10414): Calling 'onCrashHandleStart' of Bugly crash listener.
+04-25 16:47:35.462: I/CrashReport(10414): [crash callback] start user's callback:onCrashHandleStart2GetExtraDatas()
+04-25 16:47:35.462: D/CrashReport(10414): Calling 'onCrashHandleStart2GetExtraDatas' of Bugly crash listener.
+```
 
 答：请检查Bugly初始化是否设置了
 

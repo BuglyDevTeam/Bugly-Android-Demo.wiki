@@ -2,6 +2,9 @@
 
 1.确保打开了bugly debug开关，这样才能看到bugly日志，有了日志才能进行后续动作。
 
+android sdk 如何打开debug https://bugly.qq.com/docs/user-guide/instruction-manual-android/?v=20181014122344
+unity 如何打开debug https://bugly.qq.com/docs/user-guide/instruction-manual-plugin-unity/?v=20180709165613
+
 如果打开了debug可以看到bugly初始化、crash发生过程的logcat日志。TAG为"crashreport"，比如logcat -s CrashReport可以过滤出bugly相关的日志。
 
 2.有了日志，从哪里可以看到crash是否上报了呢？请本地模拟一个crash，然后查看crash发生过程logcat日志。一个crash发生后正常的日志应该包括如下信息

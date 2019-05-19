@@ -6,6 +6,8 @@
 # CRASH问题汇总
 [为什么crash没上报](https://github.com/BuglyDevTeam/Bugly-Android-Demo/wiki/%E4%B8%BA%E4%BB%80%E4%B9%88crash%E6%B2%A1%E4%B8%8A%E6%8A%A5)
 
+[为什么ANR没上报](https://github.com/BuglyDevTeam/Bugly-Android-Demo/wiki/为什么ANR没上报)
+
 # 热更新问题汇总
 [**置顶|热更新SDK接入说明**](https://github.com/BuglyDevTeam/Bugly-Android-Demo/wiki/%E7%83%AD%E6%9B%B4%E6%96%B0SDK%E6%8E%A5%E5%85%A5%E8%AF%B4%E6%98%8E)
 
@@ -29,4 +31,3 @@
 [配置了升级包，但是一直不弹升级提示框](https://github.com/BuglyDevTeam/Bugly-Android-Demo/wiki/配置了升级包，但是一直不弹升级提示框)
 
 [配置的升级弹出框样式为第二种带有图片的，为什么客户端显示的是第一种](https://github.com/BuglyDevTeam/Bugly-Android-Demo/wiki/%E9%85%8D%E7%BD%AE%E7%9A%84%E5%8D%87%E7%BA%A7%E5%BC%B9%E5%87%BA%E6%A1%86%E6%A0%B7%E5%BC%8F%E4%B8%BA%E7%AC%AC%E4%BA%8C%E7%A7%8D%E5%B8%A6%E6%9C%89%E5%9B%BE%E7%89%87%E7%9A%84%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E5%AE%A2%E6%88%B7%E7%AB%AF%E6%98%BE%E7%A4%BA%E7%9A%84%E6%98%AF%E7%AC%AC%E4%B8%80%E7%A7%8D)
-

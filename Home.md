@@ -27,6 +27,9 @@
 
 [多渠道如何管理：怎么实现一个补丁下发所有渠道包](https://buglydevteam.github.io/2017/05/15/solution-of-multiple-channel-hotpatch/)
 
+[热更新so，怎样判断是否成功
+](https://github.com/BuglyDevTeam/Bugly-Android-Demo/wiki/%E7%83%AD%E6%9B%B4%E6%96%B0so%EF%BC%8C%E6%80%8E%E6%A0%B7%E5%88%A4%E6%96%AD%E6%98%AF%E5%90%A6%E6%88%90%E5%8A%9F)
+
 # APP升级问题汇总
 [配置了升级包，但是一直不弹升级提示框](https://github.com/BuglyDevTeam/Bugly-Android-Demo/wiki/配置了升级包，但是一直不弹升级提示框)
 

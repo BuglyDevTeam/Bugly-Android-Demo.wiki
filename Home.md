@@ -1,3 +1,6 @@
+# Google Play版本是否可以有Tinker/App升级相关代码？
+由于Google Play政策限制，请不要使用bugly带升级功能的sdk，否则可能被GooglePlay检测到违规而导致警告、下架甚至封禁账号等后果。
+
 # Bugly通用问题
 [Android Q 适配了么](https://github.com/BuglyDevTeam/Bugly-Android-Demo/wiki/Android-Q-%E9%80%82%E9%85%8D%E4%BA%86%E4%B9%88)
 
